@@ -4,7 +4,7 @@ import uuid
 import os
 import config as config
 import json
-from backend.db import get_connection
+from db import get_connection
 from flask_cors import CORS
 
 app = Flask(__name__)
