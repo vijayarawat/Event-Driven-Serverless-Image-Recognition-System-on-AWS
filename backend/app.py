@@ -2,7 +2,7 @@ from flask import jsonify, request, Flask
 import boto3
 import uuid
 import os
-import backend.config as config
+import config as config
 import json
 from backend.db import get_connection
 from flask_cors import CORS
