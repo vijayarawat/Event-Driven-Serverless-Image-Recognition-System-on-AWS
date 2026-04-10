@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python virtual environment
+./venv
+
+# Node.js dependencies
+node_modules
+./image-analyzer-ui/node_modules
+
+# React build and public folders
+public
+./image-analyzer-ui/public
+
+# Source code folders
+src
