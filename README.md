@@ -1,2 +1,2 @@
 
-![](/Architecture.jpg)
+![Architecture Diagram](Architecture.jpg)
