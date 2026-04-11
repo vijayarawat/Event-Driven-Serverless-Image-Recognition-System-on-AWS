@@ -1,2 +1,2 @@
 
-![Architecture Diagram](Architecture.jpg)
+![Architecture Diagram](Architecture.png)
